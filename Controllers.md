@@ -24,7 +24,7 @@ TODO: Document
 ###RouteController
 TODO: Document
 
-###SecurityLog
+###SecurityLogController
 TODO: Document
 
 ###SettingController
