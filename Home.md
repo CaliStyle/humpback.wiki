@@ -1,7 +1,7 @@
 Welcome to the humpback wiki!  Check here often for the latest updates.
 
 #Getting Started
-Getting started with humpback is fun and easy, however Humpback is still in it's early stages and is progressing quickly, so you'll want to visit this page as well as the change log frequently for updates.  The first thing you'll want to do is fork this repository, install Sails.js, Ruby, SASS, and PhantomJs.  Then, simply do an `npm install`, this will install all of humpback's dependencies as well as bower components.  Then, run a `sails lift`.  Congrats! You just booted up your first humpback app! For more see some [Tutorials](https://github.com/CaliStyle/humpback/wiki/Tutorials)
+Getting started with humpback is fun and easy, however Humpback is still in it's early stages and is progressing quickly, so you'll want to visit this page as well as the change log frequently for updates.  The first thing you'll want to do is fork this repository, install Sails.js, Ruby, SASS, and PhantomJs.  Then, simply do an `npm install`, this will install all of humpback's dependencies as well as bower components.  Then, run a `sails lift`.  Congrats! You just booted up your first humpback app! For more on getting started see [Tutorials](https://github.com/CaliStyle/humpback/wiki/Tutorials).
 
 #Using Humpback
 Humpback is all about development speed, ease, and scalability. That said, Humpback includes a few generators that are made to effortless create models, controllers, and views for the front and back end simultaneously. On top of that, Humpback links all these files together automatically at run time which saves a ton of time, making Humpback awesome for hackathons or rapid development of production level applications. 
